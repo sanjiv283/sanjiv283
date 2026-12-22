@@ -7,7 +7,7 @@
 
 I'm a second-year Computer Science and Engineering undergraduate at VIT Vellore. I build projects across web applications, databases, FPGA logic and network measurement, and I'm interested in how complex systems behave, fail and can be made secure. My long-term goal is to build a technology company.
 
-## Selected work
+## <img src="assets/bar-selected-work.svg" width="100%" alt="Selected work">
 
 ### Padam Pidikko (Movie Night with Friends) · `in development` · `private repo`
 An Indian cinema quiz in Malayalam, Tamil, Telugu, Kannada and Hindi, with solo, daily, pass-the-phone and online room modes.
@@ -42,7 +42,7 @@ Content-based duplicate file detection, built for a SanDisk hackathon.
 - **Engineering:** hashing for exact matches, embeddings and image perceptual hashes for near-duplicates, and clustering of related files.
 - **Stack:** Python, FastAPI, PostgreSQL, scikit-learn
 
-## Technical toolkit
+## <img src="assets/bar-technical-toolkit.svg" width="100%" alt="Technical toolkit">
 Used in the projects above:
 
 - **Languages:** Python, JavaScript, Verilog, SQL and PL/SQL, R
@@ -53,15 +53,15 @@ Used in the projects above:
 - **AI/ML:** decision trees, text embeddings, clustering
 - **Testing and tools:** node:test, pytest, testthat, Playwright, GitHub Actions
 
-## Research interests
+## <img src="assets/bar-research-interests.svg" width="100%" alt="Research interests">
 Areas I want to explore further: cybersecurity, data privacy and digital identity, AI and RAG application security, computer networks, deterministic hardware, and reproducible experiments.
 
-## Next steps
+## <img src="assets/bar-next-steps.svg" width="100%" alt="Next steps">
 - Bring the tactile reflex design up on the DE2-115.
 - Collect the first real Wi-Fi measurement datasets.
 - Verify the appliance store against a live Oracle instance.
 
-## Achievements and leadership
+## <img src="assets/bar-achievements-and-leadership.svg" width="100%" alt="Achievements and leadership">
 - SanDisk hackathon participant
 - Cisco Networking Basics credential
 - NSS co-leader, Classes 11 and 12
@@ -69,6 +69,6 @@ Areas I want to explore further: cybersecurity, data privacy and digital identit
 - First prize in creative writing, two consecutive years
 - First prize in presentation, sub-district level
 
-## Connect
+## <img src="assets/bar-connect.svg" width="100%" alt="Connect">
 [GitHub](https://github.com/sanjiv283)
 <!-- TODO before publishing: add · [LinkedIn](URL) · [Email](mailto:ADDRESS) · [Portfolio](URL) -->
