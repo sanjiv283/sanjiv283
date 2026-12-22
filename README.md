@@ -9,6 +9,12 @@ I'm a second-year Computer Science and Engineering undergraduate at VIT Vellore.
 
 ## <img src="assets/bar-selected-work.svg" width="100%" alt="Selected work">
 
+### NovaOS 98 · `1st place, designathon` · `private repo`
+A Windows 98-style desktop built in the browser, made with my team. It won first place at the REDEFINE Designathon, GRAVITAS 2026.
+- **Engineering:** draggable, minimisable and maximisable windows, a Start menu and live tray clock, and apps including Minesweeper, Paint, a music player, mail and a file explorer.
+- **Stack:** React 19, TypeScript, Vite
+- **See it:** [project link](https://lnkd.in/dqzpmzam)
+
 ### Padam Pidikko (Movie Night with Friends) · `in development` · `private repo`
 An Indian cinema quiz in Malayalam, Tamil, Telugu, Kannada and Hindi, with solo, daily, pass-the-phone and online room modes.
 - **Engineering:** checksum-verified question data, versioned save migration, and host-authoritative online rooms that reuse the local game engine.
@@ -38,15 +44,15 @@ A research instrument for studying whether uncertainty-aware Wi-Fi channel recom
 - **Stack:** Python, FastAPI, SQLite
 
 ### [SmartDupe](https://github.com/sanjiv283/Smartdupe) · `hackathon prototype`
-Content-based duplicate file detection, built for a SanDisk hackathon.
+Content-based duplicate file detection, built with my team at a SanDisk hackathon.
 - **Engineering:** hashing for exact matches, embeddings and image perceptual hashes for near-duplicates, and clustering of related files.
 - **Stack:** Python, FastAPI, PostgreSQL, scikit-learn
 
 ## <img src="assets/bar-technical-toolkit.svg" width="100%" alt="Technical toolkit">
 Used in the projects above:
 
-- **Languages:** Python, JavaScript, Verilog, SQL and PL/SQL, R
-- **Software:** Flask, FastAPI, Shiny, Cloudflare Workers
+- **Languages:** Python, JavaScript, TypeScript, Verilog, SQL and PL/SQL, R
+- **Software:** React, Vite, Flask, FastAPI, Shiny, Cloudflare Workers
 - **Data:** Oracle, PostgreSQL, SQLite
 - **Networking:** WebSockets, REST APIs, Wi-Fi and latency measurement
 - **Hardware:** FPGA design for Cyclone IV, testbench simulation
@@ -62,13 +68,14 @@ Areas I want to explore further: cybersecurity, data privacy and digital identit
 - Verify the appliance store against a live Oracle instance.
 
 ## <img src="assets/bar-achievements-and-leadership.svg" width="100%" alt="Achievements and leadership">
-- SanDisk hackathon participant
-- Cisco Networking Basics credential
+- 1st place, REDEFINE Designathon, GRAVITAS 2026 (team, NovaOS 98)
+- SanDisk hackathon: my first hackathon, where our team built SmartDupe
+- Cisco Networking Basics badge
 - NSS co-leader, Classes 11 and 12
 - Sub-district chess champion
 - First prize in creative writing, two consecutive years
 - First prize in presentation, sub-district level
 
 ## <img src="assets/bar-connect.svg" width="100%" alt="Connect">
-[GitHub](https://github.com/sanjiv283)
-<!-- TODO before publishing: add · [LinkedIn](URL) · [Email](mailto:ADDRESS) · [Portfolio](URL) -->
+[Email](mailto:sanjivshine.fernandas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanjiv-shine-6b2064371/) · [GitHub](https://github.com/sanjiv283)
+
