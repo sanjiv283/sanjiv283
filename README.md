@@ -77,5 +77,5 @@ Areas I want to explore further: cybersecurity, data privacy and digital identit
 - First prize in presentation, sub-district level
 
 ## <img src="assets/bar-connect.svg" width="100%" alt="Connect">
-[Email](mailto:sanjivshine.fernandas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanjiv-shine-6b2064371/) · [GitHub](https://github.com/sanjiv283)
+[Website](https://sanjiv283.github.io) · [Email](mailto:sanjivshine.fernandas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanjiv-shine-6b2064371/) · [GitHub](https://github.com/sanjiv283)
 
